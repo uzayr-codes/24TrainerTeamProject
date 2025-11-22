@@ -1,0 +1,56 @@
+.top-bar {
+  background: #000;
+  height: 40px;
+  font-size: 14px;
+}
+
+.signup-link {
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.close-icon {
+  position: absolute;
+  right: 20px;
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+}
+
+.navbar-brand {
+  letter-spacing: -1px;
+}
+
+.nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: #000;
+}
+
+
+.search-box {
+  background: #f0f0f0;
+  border-radius: 25px;
+  width: 330px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+
+.bi {
+  cursor: pointer;
+}
+
+.bi:hover {
+  opacity: 0.7;
+}

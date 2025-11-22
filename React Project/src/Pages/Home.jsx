@@ -1,3 +1,7 @@
 export default function Home() {
-  return <div>{/* Your homepage content */}</div>;
+  return (
+    <div className="container py-5">
+      <h1>Home Page Content</h1>
+    </div>
+  );
 }
